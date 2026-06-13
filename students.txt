@@ -1,0 +1,39 @@
+2410205 moh 1 cs
+Course: oop
+---
+45 ali 2023 cs
+Course: java
+---
+2010200 Ali 2025 CS
+Course: OOP
+---
+6595 mo 2023 cs
+Course: oop
+---
+241521 kilo 2025 cs
+Course: oop
+---
+2656 ali 2026 cs
+Course: java
+---
+241020068 Ali 2029 CS
+Course: c++
+-----
+2365 Sara 2021 CS
+Course: Luka
+-----
+24102236 ali 2024 cs
+Course: java
+-----
+0 Mohammed 40 
+Course: python
+-----
+2410230 Ali 2025 CS
+Course: python
+-----
+2410230 Ali 2025 CS
+Course: python
+-----
+2410205 Ali 2024 CS
+Course: oop
+-----
